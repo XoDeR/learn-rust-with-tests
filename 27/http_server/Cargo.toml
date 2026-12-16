@@ -1,0 +1,10 @@
+[workspace]
+members = ["crates/player_server", "crates/server"]
+resolver = "3"
+
+[workspace.dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["full"] }
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }
+player_server = { path = "crates/player_server" }

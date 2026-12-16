@@ -9,10 +9,6 @@ async fn show_score() -> &'static str {
     "20"
 }
 
-fn main() {
-    println!("Hello, world!");
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
