@@ -1,7 +1,12 @@
 use axum::Router;
+use axum::routing::get;
 
 pub fn player_server() -> Router {
-    Router::new()
+    Router::new().route("/players/{name}", get(show_score))
+}
+
+async fn show_score() -> &'static str {
+    "20"
 }
 
 fn main() {
